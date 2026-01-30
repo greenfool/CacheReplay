@@ -1,0 +1,3 @@
+/home/lixu/cpt/tools/CacheReplay/CMakeFiles/CacheSim.dir
+/home/lixu/cpt/tools/CacheReplay/CMakeFiles/edit_cache.dir
+/home/lixu/cpt/tools/CacheReplay/CMakeFiles/rebuild_cache.dir
